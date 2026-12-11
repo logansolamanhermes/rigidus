@@ -81,6 +81,7 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v1.4** — Deep skin: stencil/military layout (dog-tag serial strip under the masthead, perforated stencil-plate nav rail, riveted figure frames, stencil H2 plates, perforated-plate TOC); all 11 SVGs redrawn as riveted stencil plates.
 - **v1.0** — System published. Ten sections, fourteen reserved artworks, zero vector files received.
 - **v1.1** — Venture Builder launch package added: Module 2 factory sourcing matrix, Module 3 launch budget & financial projection, Module 4 go-to-market roadmap.
 - **v1.3** — Artwork Register now embeds the real image for every artwork: each register row shows a linked thumbnail of its SVG/JPG from assets/img/, with the filename kept as a small caption underneath — no filename-only references.

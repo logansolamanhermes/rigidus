@@ -1,31 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100" role="img">
-<rect width="1600" height="1100" fill="#3D4035"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#9E2A2B">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW</text>
-<path d="M650 120 L760 120 L800 90 L840 120 L950 120 L1040 190 L990 260 L950 240 L950 420 L650 420 L650 240 L610 260 L560 190 Z" fill="none" stroke="#E6DFD3" stroke-width="2"/>
-<text x="800" y="470" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="middle" font-weight="400">GARMENT — RIGIDUS SHELL</text>
-<line x1="700" y1="180" x2="420" y2="540" stroke="#E6DFD3" stroke-width="1" stroke-dasharray="4 4"/>
-<line x1="800" y1="420" x2="800" y2="540" stroke="#E6DFD3" stroke-width="1" stroke-dasharray="4 4"/>
-<line x1="920" y1="400" x2="1180" y2="540" stroke="#E6DFD3" stroke-width="1" stroke-dasharray="4 4"/>
-<text x="64" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#E6DFD3" text-anchor="start" font-weight="400">(A) RIVETED CANVAS SERIAL PLATE — 90 × 55 MM</text>
-<rect x="64" y="600" width="440" height="180" fill="#3D4035"/>
-<rect x="87" y="623" width="34" height="34" fill="none" stroke="#E6DFD3" stroke-width="3"/><circle cx="87" cy="623" r="2" fill="#9E2A2B"/><circle cx="121" cy="623" r="2" fill="#9E2A2B"/><circle cx="87" cy="657" r="2" fill="#9E2A2B"/><circle cx="121" cy="657" r="2" fill="#9E2A2B"/>
-<text x="146" y="672" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="30" letter-spacing="-0.9" font-weight="700" fill="#E6DFD3">RIGIDUS®</text>
-<text x="64" y="740" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#E6DFD3">FORTIFIED.</text>
-<text x="64" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">BAR-TACK, 6 STITCHES · CENTRED ±1 MM</text>
-<text x="580" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#E6DFD3" text-anchor="start" font-weight="400">(B) TAGLESS / TRANSFER</text>
-<rect x="580" y="600" width="440" height="180" fill="#4A4D40" stroke="#E6DFD3" stroke-width="1"/>
-<text x="600" y="640" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#E6DFD3">WASH COLD. DO NOT COMPROMISE THE FORTIFICATION.</text>
-<text x="600" y="672" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#E6DFD3">FORTIFIED AT BASECAMP.</text>
-<text x="600" y="704" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#E6DFD3">500D RIPSTOP. TAPED SEAMS.</text>
-<text x="600" y="736" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="0.8" fill="#E6DFD3">MADE FOR THE STORM, NOT THE LOBBY.</text>
-<text x="580" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">6 PT MONO · +4% · 30 MM BELOW COLLAR SEAM · 4 LINES MAX.</text>
-<text x="1096" y="580" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#E6DFD3" text-anchor="start" font-weight="400">(C) HEM TAB — 12 × 12 MM</text>
-<rect x="1096" y="600" width="180" height="180" fill="#9E2A2B"/>
-<rect x="1150" y="654" width="72" height="72" fill="none" stroke="#3D4035" stroke-width="5"/><circle cx="1150" cy="654" r="4" fill="#9E2A2B"/><circle cx="1222" cy="654" r="4" fill="#9E2A2B"/><circle cx="1150" cy="726" r="4" fill="#9E2A2B"/><circle cx="1222" cy="726" r="4" fill="#9E2A2B"/>
-<text x="1096" y="820" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">ACCENT GROUND · 6 MM GROUND PORTAL</text>
-<text x="1096" y="850" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">BOTTOM LEFT HEM · 25 MM FROM SIDE SEAM</text>
-<line x1="64" y1="900" x2="1536" y2="900" stroke="#E6DFD3" stroke-width="1"/>
-<text x="64" y="940" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">STITCH: 12 PER INCH · FLATLOCK AT SEAMS · BARTACK INDICATED BY HAIRLINES</text>
-<text x="64" y="970" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">QUALITY GATE: LABEL CENTRED ±1 MM · HEM PORTAL STRAIGHT, NOT SKEWED · NO THREAD TAIL</text>
-<text x="64" y="1040" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">CARE: WASH COLD · LINE DRY · NO SOFTENER</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#E6DFD3"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#9E2A2B" text-anchor="start" font-weight="600">FIG 08.1 — APPAREL &amp; LABELING · EXPLODED VIEW — APPAREL &amp; LABELING · EXPLODED VIEW</text>
+<line x1="64" y1="72" x2="1536" y2="72" stroke="#9E2A2B" stroke-width="2"/>
+<text x="64" y="130" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="600">GARMENT — RIGIDUS SHELL</text>
+<rect x="300" y="220" width="440" height="400" fill="#3D4035" stroke="#3D4035" stroke-width="3"/>
+<rect x="308" y="228" width="424" height="384" fill="none" stroke="#3D4035" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="316" cy="236" r="4" fill="#3D4035"/>
+<circle cx="724" cy="236" r="4" fill="#3D4035"/>
+<circle cx="316" cy="604" r="4" fill="#3D4035"/>
+<circle cx="724" cy="604" r="4" fill="#3D4035"/>
+<text x="520" y="470" font-family="'Saira Stencil One', 'Archivo', Arial, sans-serif" font-size="40" letter-spacing="1.5" fill="#E6DFD3" text-anchor="middle" font-weight="800">RIGIDUS®</text>
+<rect x="860" y="220" width="620" height="110" fill="#E6DFD3" stroke="#3D4035" stroke-width="3"/>
+<rect x="868" y="228" width="604" height="94" fill="none" stroke="#3D4035" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="876" cy="236" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="236" r="4" fill="#3D4035"/>
+<circle cx="876" cy="314" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="314" r="4" fill="#3D4035"/>
+<text x="900" y="268" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="600">(A) RIVETED CANVAS SERIAL PLATE — 90 × 55 MM</text>
+<text x="900" y="302" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="275" x2="860" y2="275" stroke="#9E2A2B" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="275" r="5" fill="#9E2A2B"/>
+<rect x="860" y="360" width="620" height="110" fill="#E6DFD3" stroke="#3D4035" stroke-width="3"/>
+<rect x="868" y="368" width="604" height="94" fill="none" stroke="#3D4035" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="876" cy="376" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="376" r="4" fill="#3D4035"/>
+<circle cx="876" cy="454" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="454" r="4" fill="#3D4035"/>
+<text x="900" y="408" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="600">(B) TAGLESS / TRANSFER</text>
+<text x="900" y="442" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="415" x2="860" y2="415" stroke="#9E2A2B" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="415" r="5" fill="#9E2A2B"/>
+<rect x="860" y="500" width="620" height="110" fill="#E6DFD3" stroke="#3D4035" stroke-width="3"/>
+<rect x="868" y="508" width="604" height="94" fill="none" stroke="#3D4035" stroke-width="1" stroke-dasharray="6 5"/>
+<circle cx="876" cy="516" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="516" r="4" fill="#3D4035"/>
+<circle cx="876" cy="594" r="4" fill="#3D4035"/>
+<circle cx="1464" cy="594" r="4" fill="#3D4035"/>
+<text x="900" y="548" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="600">(C) HEM TAB — 12 × 12 MM</text>
+<text x="900" y="582" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#3D4035" text-anchor="start" font-weight="400">SEWN · HEAT-SET · NEVER A STICKER</text>
+<line x1="740" y1="555" x2="860" y2="555" stroke="#9E2A2B" stroke-width="2" stroke-dasharray="6 5"/>
+<circle cx="740" cy="555" r="5" fill="#9E2A2B"/>
 </svg>

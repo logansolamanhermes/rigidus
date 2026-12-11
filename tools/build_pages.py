@@ -54,7 +54,7 @@ PAGES = [
 CFG = {
     "title": "RIGIDUS® Brand Identity Guidelines",
     "mantra": "FORTIFIED.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.4",
     "copyright": "2026 RIGIDUS®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/rigidus/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/rigidus/issues/new?labels=feedback",
@@ -294,13 +294,16 @@ def render_page(slug, num, title, group, cfg, search_json):
         p_at = article.find("<p>", h1_end)
         if p_at != -1:
             article = article[:p_at] + '<p class="lede">' + article[p_at + 3:]
-    h1_text = _strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1))
+    # NOTE (11 Dec 2026): H1/TOC text comes out of md_to_html already entity-escaped
+    # (e.g. "&" -> "&amp;"), so unescape BEFORE _html.escape re-escapes it downstream,
+    # otherwise titles/crumbs render as "&amp;amp;" (double-escape bug found live 11 Dec 2026).
+    h1_text = _html.unescape(_strip_tags(re.search(r"<h1[^>]*>(.*?)</h1>", article, flags=re.S).group(1)))
     page_title = h1_text or meta.get("title", title)
 
     # TOC from h2/h3.
     toc_items = []
     for hm in re.finditer(r'<h([23]) id="([^"]+)">(.*?)</h[23]>', article, flags=re.S):
-        lvl, hid, inner = hm.group(1), hm.group(2), _strip_tags(hm.group(3))
+        lvl, hid, inner = hm.group(1), hm.group(2), _html.unescape(_strip_tags(hm.group(3)))
         toc_items.append(
             f'<li class="lvl{lvl}"><a href="#{hid}">{_html.escape(inner)}</a></li>'
         )
@@ -381,7 +384,7 @@ def render_page(slug, num, title, group, cfg, search_json):
 <link rel="stylesheet" href="assets/css/rigidus.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23E6DFD3' stroke-width='2'/%3E%3Ccircle cx='8' cy='8' r='2' fill='%239E2A2B'/%3E%3Ccircle cx='24' cy='8' r='2' fill='%239E2A2B'/%3E%3Ccircle cx='8' cy='24' r='2' fill='%239E2A2B'/%3E%3Ccircle cx='24' cy='24' r='2' fill='%239E2A2B'/%3E%3C/svg%3E">
 </head>
-<body data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
+<body class="layout-stencil" data-root="" data-page="{slug}" data-title="{_html.escape(title)}">
 <a class="skip" href="#article">Skip to content</a>
 
 <header class="masthead">
@@ -394,7 +397,8 @@ def render_page(slug, num, title, group, cfg, search_json):
   <div id="socials" style="display:flex;gap:2px">{soc_html}</div>
 </header>
 
-<div class="shell">
+<div class="dogtag"><span>SN 20-001</span><span>RIGIDUS® — FORTIFIED.</span><span>ISSUE 04 · BASECAMP</span></div>
+<div class="shell stencil-shell">
   <aside class="sidebar" id="sidebar" aria-label="Guidelines navigation">
     <div id="navlist">{nav_html}</div>
     <div class="sys">
