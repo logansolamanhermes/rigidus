@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
+<rect width="1600" height="700" fill="#3D4035"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#9E2A2B">FIG 09.1 — CO-BRAND LOCKUP</text>
+<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E6DFD3" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
+<rect x="79" y="154" width="72" height="72" fill="none" stroke="#E6DFD3" stroke-width="5"/><circle cx="79" cy="154" r="4" fill="#9E2A2B"/><circle cx="151" cy="154" r="4" fill="#9E2A2B"/><circle cx="79" cy="226" r="4" fill="#9E2A2B"/><circle cx="151" cy="226" r="4" fill="#9E2A2B"/>
+<text textLength="300" lengthAdjust="spacingAndGlyphs" x="200" y="222" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">RIGIDUS</text>
+<text x="512" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#E6DFD3">®</text>
+<rect x="560" y="145" width="2" height="90" fill="#E6DFD3"/>
+<text x="561" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#C9C2B0" text-anchor="middle" font-weight="400">1 PT · 1 PORTAL-HEIGHT</text>
+<rect x="610" y="160" width="70" height="70" fill="none" stroke="#E6DFD3" stroke-width="2"/>
+<text x="700" y="215" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">RIGIDUS AT 1.2X · PARTNER AT 1.0X · RIGIDUS FIRST, ALWAYS</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#E6DFD3" text-anchor="start" font-weight="400">STACKED VARIANT — RIGIDUS TOP</text>
+<rect x="64" y="406" width="48" height="48" fill="none" stroke="#E6DFD3" stroke-width="3"/><circle cx="64" cy="406" r="3" fill="#9E2A2B"/><circle cx="112" cy="406" r="3" fill="#9E2A2B"/><circle cx="64" cy="454" r="3" fill="#9E2A2B"/><circle cx="112" cy="454" r="3" fill="#9E2A2B"/>
+<text x="150" y="446" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">RIGIDUS</text>
+<line x1="64" y1="480" x2="500" y2="480" stroke="#E6DFD3" stroke-width="1"/>
+<rect x="64" y="510" width="48" height="48" fill="none" stroke="#E6DFD3" stroke-width="2"/>
+<text x="130" y="544" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">PARTNER</text>
+<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#9E2A2B" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
+<rect x="900" y="406" width="48" height="48" fill="none" stroke="#E6DFD3" stroke-width="3"/><circle cx="900" cy="406" r="3" fill="#9E2A2B"/><circle cx="948" cy="406" r="3" fill="#9E2A2B"/><circle cx="900" cy="454" r="3" fill="#9E2A2B"/><circle cx="948" cy="454" r="3" fill="#9E2A2B"/>
+<text x="980" y="446" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">RIGIDUS</text>
+<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#E6DFD3" stroke-width="2"/>
+<text x="1350" y="444" font-family="'Saira Stencil One', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#E6DFD3" text-anchor="start" font-weight="700">PARTNER</text>
+<line x1="880" y1="400" x2="1536" y2="580" stroke="#9E2A2B" stroke-width="4"/>
+<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#9E2A2B" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
+<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#C9C2B0" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 PORTAL-HEIGHT AROUND COMPOSITE</text>
+</svg>
